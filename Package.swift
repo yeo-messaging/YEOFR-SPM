@@ -10,8 +10,8 @@ let package = Package(
   targets: [
     .binaryTarget(
       name: "YEOFR",
-      url: "https://github.com/yeo-messaging/YEOFR-SPM/releases/download/0.11.5/YEOFR.xcframework.zip",
-      checksum: "44931fd6ef2099759f591e8511cb3c9ebf389c8952baf01a700e1696a2cce8e6"
+      url: "https://github.com/yeo-messaging/YEOFR-SPM/releases/download/0.12.2/YEOFR.xcframework.zip",
+      checksum: "0c72595b19dfc7875d459572c8fee3e4b5dcaea400a14751b8096dd64c0d9ada"
     )
   ]
 )
